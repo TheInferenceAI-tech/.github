@@ -1,0 +1,21 @@
+name: Bug report
+description: Report a reproducible defect without personal data.
+labels: ["type:bug", "status:triage"]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps and affected version
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact and safe evidence
+      description: Do not include credentials or learner information.
