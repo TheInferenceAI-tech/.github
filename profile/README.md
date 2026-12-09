@@ -15,7 +15,9 @@ Explore explanations, practice concepts through code, and develop projects you c
 
 | Learn | Practice | Explore |
 | --- | --- | --- |
-| [AI engineering blog](https://theinferenceai.tech/blog) | [Visit InferenceAI](https://theinferenceai.tech) | [Our website](https://theinferenceai.tech) |
+| [AI engineering blog](https://theinferenceai.tech/blog) | [Coding problems](https://theinferenceai.tech/problems) | [Projects](https://theinferenceai.tech/projects) |
+
+[Study plans](https://theinferenceai.tech/study-plans) · [Research](https://theinferenceai.tech/research)
 
 ### Our approach
 
