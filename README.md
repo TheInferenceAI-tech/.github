@@ -9,7 +9,7 @@ This repository contains our [organization profile](profile/README.md) and origi
 - PNG hero alternatives provide static and reduced-motion fallbacks.
 - SVG avatar remains editable as vector artwork.
 
-The profile supports light and dark themes with a descriptive text fallback. GitHub chooses which supported HTML features to render.
+The profile uses original static SVG banners (`profile-light.svg` and `profile-dark.svg`) with descriptive alternative text. Older animated assets remain available, but are not used in the profile. GitHub chooses which supported HTML features to render.
 
 ## Contributing
 
