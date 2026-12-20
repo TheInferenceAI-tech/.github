@@ -3,14 +3,12 @@
   <img src="../assets/profile-light.svg" alt="InferenceAI — Understand. Build. Prove. A practical path into AI engineering." width="1280">
 </picture>
 
-### Practical learning for future AI engineers.
+### Practical AI engineering education.
 
-Learn the ideas, apply them through coding practice, and build evidence of what you can do.
+Understand concepts, build with code, and show your skills through projects.
 
-**[Explore InferenceAI →](https://theinferenceai.tech)** · [Learning paths](https://theinferenceai.tech/learn) · [Coding practice](https://theinferenceai.tech/problems) · [Articles](https://theinferenceai.tech/blog)
+📖 **Learn** · Structured paths from foundations to applied engineering.  
+🧩 **Practice** · Coding exercises and interview preparation.  
+🛠 **Build** · Projects that put learning to work.
 
-| 📖 Understand | 🧩 Practice | 🛠 Build |
-| --- | --- | --- |
-| Explore AI concepts through structured learning. | Apply your knowledge to focused coding problems. | Develop projects and share your learning progress. |
-
-For university students and aspiring AI engineers around the world.
+**[Explore InferenceAI →](https://theinferenceai.tech)** · [Interview articles](https://theinferenceai.tech/interview-articles) · [Coding practice](https://theinferenceai.tech/problems)
