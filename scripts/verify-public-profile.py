@@ -10,6 +10,7 @@ allowed_links = {
     'https://theinferenceai.tech/learn',
     'https://theinferenceai.tech/problems',
     'https://theinferenceai.tech/blog',
+    'https://theinferenceai.tech/interview-articles',
 }
 for link in re.findall(r'https?://[^\s)"<>]+', profile):
     assert link in allowed_links, 'Public profile link requires explicit review'
