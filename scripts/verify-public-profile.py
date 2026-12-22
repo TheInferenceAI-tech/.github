@@ -11,6 +11,17 @@ allowed_links = {
     'https://theinferenceai.tech/problems',
     'https://theinferenceai.tech/blog',
     'https://theinferenceai.tech/interview-articles',
+    'https://theinferenceai.tech/academy',
+    'https://theinferenceai.tech/compiler',
+    'https://theinferenceai.tech/research',
+    'https://theinferenceai.tech/learn/inference-handbook',
+    'https://github.com/harshalDharpure',
+    'https://github.com/TheInferenceAI-tech/ai-engineering-roadmap',
+    'https://github.com/TheInferenceAI-tech/python-for-ai-engineers',
+    'https://github.com/TheInferenceAI-tech/machine-learning-labs',
+    'https://github.com/TheInferenceAI-tech/llm-engineering-labs',
+    'https://github.com/TheInferenceAI-tech/inference-engineering-labs',
+    'https://github.com/TheInferenceAI-tech/ai-engineering-interviews',
 }
 for link in re.findall(r'https?://[^\s)"<>]+', profile):
     assert link in allowed_links, 'Public profile link requires explicit review'
