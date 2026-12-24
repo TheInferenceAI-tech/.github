@@ -11,6 +11,8 @@
 
 ## Your path into AI engineering
 
+![Understand a concept, build and test it, then explain your evidence](../assets/learning-path.svg)
+
 **Python & data → Machine learning → LLM applications → Inference systems → Projects & interviews**
 
 Start where your prerequisites are strongest. The [eight-stage roadmap](https://github.com/TheInferenceAI-tech/ai-engineering-roadmap) connects the tracks, includes a local study planner, and gives you four portfolio briefs with clear acceptance criteria.
@@ -51,7 +53,7 @@ These are focused educational models. Estimates and synthetic traces are labeled
 
 ## Continue on InferenceAI
 
-[Learning paths](https://theinferenceai.tech/learn) · [Academy](https://theinferenceai.tech/academy) · [Compiler](https://theinferenceai.tech/compiler) · [Research](https://theinferenceai.tech/research) · [Inference handbook](https://theinferenceai.tech/learn/inference-handbook)
+[Learning tracks](https://theinferenceai.tech/learn) · [Blog](https://theinferenceai.tech/blog) · [Academy](https://theinferenceai.tech/academy) · [Compiler](https://theinferenceai.tech/compiler) · [Research](https://theinferenceai.tech/research) · [Inference handbook](https://theinferenceai.tech/learn/inference-handbook)
 
 ## Build with us
 
