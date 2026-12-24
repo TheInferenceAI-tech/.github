@@ -30,6 +30,7 @@ Start where your prerequisites are strongest. The [eight-stage roadmap](https://
 |---|---|
 | [**llm-engineering-labs**](https://github.com/TheInferenceAI-tech/llm-engineering-labs) | Chunking, an inspectable retrieval baseline, rank fusion, context budgets and citation-identifier checks. **5 offline lectures + labs.** |
 | [**inference-engineering-labs**](https://github.com/TheInferenceAI-tech/inference-engineering-labs) | KV-cache accounting, serving metrics, token-budgeted batches, INT8 reconstruction and LRU traces. **5 CPU-only lectures + labs.** |
+| [**agentic-ai-fieldguide**](https://github.com/TheInferenceAI-tech/agentic-ai-fieldguide) | 12 beginner lessons, an offline tool-and-evidence trace, safety exercises and a fictional campus-help capstone. |
 
 ### Projects & interview practice
 
@@ -47,7 +48,7 @@ Each computational track follows the same learning loop:
 3. **Check** the public cases and add a counterexample of your own.
 4. **Explain** the assumptions, result and a limitation.
 
-The initial collection has **24 computational exercises**, with reference implementations and local checks. The code uses **Python 3.11+ and its standard library**. You can start without a GPU, a model download or an API key. The repositories are self-contained; the website offers additional lessons, practice and discovery.
+The five original hands-on tracks have **24 computational exercises**, with reference implementations and local checks. The code uses **Python 3.11+ and its standard library**. You can start without a GPU, a model download or an API key. The repositories are self-contained; the website offers additional lessons, practice and discovery.
 
 These are focused educational models. Estimates and synthetic traces are labeled, source references are linked, and passing a small test suite is kept distinct from real deployment evidence. See each repository's scope and maintenance policy.
 
